@@ -18,7 +18,7 @@ ICT Student at Sripatum University (GPAX 3.26) — Building practical enterprise
 
 | Project | Tech Stack | Live Demo |
 | :--- | :--- | :---: |
-| **Asset Management & IT Help Desk System**<br>ระบบบริหารจัดการครุภัณฑ์ด้วย QR Code, ยืม-คืน, แจ้งซ่อม และทดสอบสิทธิ์ใช้งาน | `React` `Vite` `Supabase` `PostgreSQL` `SQL` `QA` | [Try Demo ↗](https://patiphon-portfolio.vercel.app/demos/asset-management/index.html) |
+| **Asset Management System**<br>ระบบบริหารจัดการครุภัณฑ์ด้วย QR Code, ยืม-คืน, บันทึกประวัติสถานะ และทดสอบสิทธิ์ใช้งาน | `React` `Vite` `Supabase` `PostgreSQL` `SQL` `QA` | [Try Demo ↗](https://patiphon-portfolio.vercel.app/demos/asset-management/index.html) |
 | **Work-Time & IT Requisition System**<br>ระบบลงเวลาทำงานและส่งคำขอเบิกอุปกรณ์ไอที พร้อมระบบอนุมัติ | `HTML5` `CSS3` `JavaScript` `MySQL` `PHP` | [Try Demo ↗](https://patiphon-portfolio.vercel.app/demos/it-requisition/index.html) |
 | **Smart Welfare & Sports Booking System**<br>ระบบจองสนามกีฬาและศูนย์สุขภาพบุคลากร แยกบทบาทผู้ใช้/แอดมิน | `HTML5` `CSS3` `JavaScript` `Responsive UI` | [Try Demo ↗](https://patiphon-portfolio.vercel.app/demos/hospital-sports/index.html) |
 | **Workflow & RPA Automation**<br>แจ้งเตือนผลฟุตบอลผ่าน Discord (n8n) และแจ้งเตือนการจองห้องพักผ่าน LINE (UiPath) | `n8n` `UiPath` `LINE API` `Discord Webhook` `Google Sheets` | [View Portfolio ↗](https://patiphon-portfolio.vercel.app) |
