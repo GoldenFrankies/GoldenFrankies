@@ -1,16 +1,42 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**GoldenFrankies/GoldenFrankies** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Patiphon Aobtom (ปฏิพล อบทม) 👋
 
-Here are some ideas to get you started:
+**Junior Web Developer &nbsp;|&nbsp; QA / Software Tester &nbsp;|&nbsp; IT System Specialist**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ICT Student at Sripatum University (GPAX 3.26) — Building practical enterprise web apps, SQL databases, workflow automation (RPA/n8n), and ensuring software quality through structured QA testing.
+
+[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-patiphon--portfolio.vercel.app-0284c7?style=for-the-badge)](https://patiphon-portfolio.vercel.app)
+[![Resume](https://img.shields.io/badge/📄_Resume_PDF-Download-0f172a?style=for-the-badge)](https://patiphon-portfolio.vercel.app/Patiphon-Aobtom-Resume.pdf)
+[![Email](https://img.shields.io/badge/Email-Frangbam1230%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Frangbam1230@gmail.com)
+
+</div>
+
+---
+
+### 🚀 Featured Projects (Live Demos)
+
+| Project | Tech Stack | Live Demo |
+| :--- | :--- | :---: |
+| **Asset Management & IT Help Desk System**<br>ระบบบริหารจัดการครุภัณฑ์ด้วย QR Code, ยืม-คืน, แจ้งซ่อม และทดสอบสิทธิ์ใช้งาน | `React` `Vite` `Supabase` `PostgreSQL` `SQL` `QA` | [Try Demo ↗](https://patiphon-portfolio.vercel.app/demos/asset-management/index.html) |
+| **Work-Time & IT Requisition System**<br>ระบบลงเวลาทำงานและส่งคำขอเบิกอุปกรณ์ไอที พร้อมระบบอนุมัติ | `HTML5` `CSS3` `JavaScript` `MySQL` `PHP` | [Try Demo ↗](https://patiphon-portfolio.vercel.app/demos/it-requisition/index.html) |
+| **Smart Welfare & Sports Booking System**<br>ระบบจองสนามกีฬาและศูนย์สุขภาพบุคลากร แยกบทบาทผู้ใช้/แอดมิน | `HTML5` `CSS3` `JavaScript` `Responsive UI` | [Try Demo ↗](https://patiphon-portfolio.vercel.app/demos/hospital-sports/index.html) |
+| **Workflow & RPA Automation**<br>แจ้งเตือนผลฟุตบอลผ่าน Discord (n8n) และแจ้งเตือนการจองห้องพักผ่าน LINE (UiPath) | `n8n` `UiPath` `LINE API` `Discord Webhook` `Google Sheets` | [View Portfolio ↗](https://patiphon-portfolio.vercel.app) |
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+- **Web & Frontend:** `HTML5` `CSS3` `JavaScript (ES6+)` `React` `Vite` `Responsive UI`
+- **QA & Testing:** `Manual Testing` `Test Case Design` `Bug Tracking` `UAT` `Cross-Device QA`
+- **Database & Backend:** `PostgreSQL` `Supabase` `MySQL` `SQL & Triggers` `RLS` `Node.js` `Express` `Java` `PHP (Basic)`
+- **Automation & Workflow:** `UiPath (RPA)` `n8n` `Git & GitHub` `Vercel` `VS Code`
+
+---
+
+### 📫 Contact & Open to Work
+
+- 📍 **Location:** Bangkok, Thailand (Open to Work)
+- 📧 **Email:** Frangbam1230@gmail.com
+- 📞 **Phone:** 080-217-4531
+- 🌐 **Portfolio:** https://patiphon-portfolio.vercel.app
