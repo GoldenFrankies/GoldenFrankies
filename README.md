@@ -4,9 +4,10 @@
 
 **Junior Web Developer &nbsp;|&nbsp; QA / Software Tester &nbsp;|&nbsp; IT System Specialist**
 
-ICT Student at Sripatum University (GPAX 3.26) — Building practical enterprise web apps, SQL databases, workflow automation (RPA/n8n), and ensuring software quality through structured QA testing.
+Fresh Graduate (B.Sc. in Information and Communication Technology, Sripatum University, 2026 — GPAX 3.26, Available Immediately) — Building practical enterprise web apps, SQL databases, workflow automation (RPA/n8n), and ensuring software quality through structured QA testing.
 
 [![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-patiphon--portfolio.vercel.app-0284c7?style=for-the-badge)](https://patiphon-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Patiphon_Aobtom-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/patiphon-aobtom/)
 [![Resume](https://img.shields.io/badge/📄_Resume_PDF-Download-0f172a?style=for-the-badge)](https://patiphon-portfolio.vercel.app/Patiphon-Aobtom-Resume.pdf)
 [![Email](https://img.shields.io/badge/Email-Frangbam1230%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Frangbam1230@gmail.com)
 
@@ -36,7 +37,8 @@ ICT Student at Sripatum University (GPAX 3.26) — Building practical enterprise
 
 ### 📫 Contact & Open to Work
 
-- 📍 **Location:** Bangkok, Thailand (Open to Work)
+- 📍 **Location:** Bangkok, Thailand (Open to Work — Available Immediately)
 - 📧 **Email:** Frangbam1230@gmail.com
 - 📞 **Phone:** 080-217-4531
+- 💼 **LinkedIn:** https://www.linkedin.com/in/patiphon-aobtom/
 - 🌐 **Portfolio:** https://patiphon-portfolio.vercel.app
