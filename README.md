@@ -19,6 +19,7 @@ Fresh Graduate (B.Sc. in Information and Communication Technology, Sripatum Univ
 
 | Project | Tech Stack | Live Demo |
 | :--- | :--- | :---: |
+| **QA Automation Portfolio (`patiphon-qa-automation`)**<br>19 E2E test cases × Desktop & Mobile = 38/38 passing, Test Plan & 6 Real Bug Reports | `Playwright` `TypeScript` `E2E Testing` `POM` `HTML Report` | [View Repo ↗](https://github.com/GoldenFrankies/patiphon-qa-automation) |
 | **Asset Management System**<br>ระบบบริหารจัดการครุภัณฑ์ด้วย QR Code, ยืม-คืน, บันทึกประวัติสถานะ และทดสอบสิทธิ์ใช้งาน | `React` `Vite` `Supabase` `PostgreSQL` `SQL` `QA` | [Try Demo ↗](https://patiphon-portfolio.vercel.app/demos/asset-management/index.html) |
 | **Work-Time & IT Requisition System**<br>ระบบลงเวลาทำงานและส่งคำขอเบิกอุปกรณ์ไอที พร้อมระบบอนุมัติ | `HTML5` `CSS3` `JavaScript` `MySQL` `PHP` | [Try Demo ↗](https://patiphon-portfolio.vercel.app/demos/it-requisition/index.html) |
 | **Smart Welfare & Sports Booking System**<br>ระบบจองสนามกีฬาและศูนย์สุขภาพบุคลากร แยกบทบาทผู้ใช้/แอดมิน | `HTML5` `CSS3` `JavaScript` `Responsive UI` | [Try Demo ↗](https://patiphon-portfolio.vercel.app/demos/hospital-sports/index.html) |
@@ -29,7 +30,7 @@ Fresh Graduate (B.Sc. in Information and Communication Technology, Sripatum Univ
 ### 🛠️ Tech Stack & Tools
 
 - **Web & Frontend:** `HTML5` `CSS3` `JavaScript (ES6+)` `React` `Vite` `Responsive UI`
-- **QA & Testing:** `Manual Testing` `Test Case Design` `Bug Tracking` `UAT` `Cross-Device QA`
+- **QA & Testing:** `Playwright (E2E Automation)` `Manual Testing` `Test Case Design` `Bug Tracking` `UAT` `Cross-Device QA`
 - **Database & Backend:** `PostgreSQL` `Supabase` `MySQL` `SQL & Triggers` `RLS` `Node.js` `Express` `Java` `PHP (Basic)`
 - **Automation & Workflow:** `UiPath (RPA)` `n8n` `Git & GitHub` `Vercel` `VS Code`
 
