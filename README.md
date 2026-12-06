@@ -20,6 +20,7 @@ Fresh Graduate (B.Sc. in Information and Communication Technology, Sripatum Univ
 | Project | Tech Stack | Live Demo |
 | :--- | :--- | :---: |
 | **QA Automation Portfolio (`patiphon-qa-automation`)**<br>19 E2E test cases × Desktop & Mobile = 38/38 passing, Test Plan & 6 Real Bug Reports | `Playwright` `JavaScript (Node.js)` `E2E Testing` `GitHub Actions` | [View Repo ↗](https://github.com/GoldenFrankies/patiphon-qa-automation) |
+| **LeaveFlow — Full-Stack Leave Management & API Testing (`leaveflow-api-app`)**<br>8 REST API endpoints, real SQLite database with SQL `GROUP BY / SUM`, RBAC, and 16/16 automated API tests | `Node.js` `Express` `SQLite` `JWT` `Playwright API Testing` `Postman` | [View Repo ↗](https://github.com/GoldenFrankies/leaveflow-api-app) |
 | **Asset Management System**<br>ระบบบริหารจัดการครุภัณฑ์ด้วย QR Code, ยืม-คืน, บันทึกประวัติสถานะ และทดสอบสิทธิ์ใช้งาน | `React` `Vite` `Supabase` `PostgreSQL` `SQL` `QA` | [Try Demo ↗](https://patiphon-portfolio.vercel.app/demos/asset-management/index.html) |
 | **Work-Time & IT Requisition System**<br>ระบบลงเวลาทำงานและส่งคำขอเบิกอุปกรณ์ไอที พร้อมระบบอนุมัติ | `HTML5` `CSS3` `JavaScript` `MySQL` `PHP` | [Try Demo ↗](https://patiphon-portfolio.vercel.app/demos/it-requisition/index.html) |
 | **Smart Welfare & Sports Booking System**<br>ระบบจองสนามกีฬาและศูนย์สุขภาพบุคลากร แยกบทบาทผู้ใช้/แอดมิน | `HTML5` `CSS3` `JavaScript` `Responsive UI` | [Try Demo ↗](https://patiphon-portfolio.vercel.app/demos/hospital-sports/index.html) |
